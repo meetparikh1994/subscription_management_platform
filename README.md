@@ -2,7 +2,7 @@
 
 > One dashboard to find every subscription across UPI and cards, get warned before renewals, spot unused ones, and cancel in one tap.
 
-**Role:** Product Manager (team case study) | **Type:** Consumer fintech, 0-to-1 | **Market:** India
+**Role:** Product Manager (team case study) | **Type:** Consumer fintech, 0-to-1 | **Market:** India | **Demo:** Download and View Prototype video
 
 ---
 
