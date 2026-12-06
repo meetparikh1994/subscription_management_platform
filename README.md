@@ -3,9 +3,6 @@
 > One dashboard to find every subscription across UPI and cards, get warned before renewals, spot unused ones, and cancel in one tap.
 
 **Role:** Product Manager (team case study) | **Type:** Consumer fintech, 0-to-1 | **Market:** India
-**Deliverables:** PRD, user research, competitor analysis, user journeys, clickable prototype
-**Live prototype:** [Open prototype](https://preview--group-5-pocket-wise.lovable.app/)
-**Full PRD:** [Add your Google Doc link here]
 
 ---
 
@@ -124,10 +121,3 @@ Reviewer feedback highlighted areas to strengthen:
 
 ---
 
-## Team
-
-[Add teammates' names / roles here]
-
-## Contact
-
-[Your name] · [LinkedIn] · [Email]
